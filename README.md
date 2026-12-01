@@ -61,10 +61,6 @@ I enjoy exploring how technology works behind the scenes, from web development a
 
 </div>
 
-> I don't want AI to be something I only call through an API. I want to understand the technology behind it and build useful systems around it.
-
-<br/>
-
 <!-- ═══════════════════════════════════════════════════════════
      4. TECH STACK
 ═══════════════════════════════════════════════════════════ -->
@@ -142,75 +138,6 @@ Currently exploring:
 - 🌐 Networking fundamentals and troubleshooting.
 - 🔐 Ethical hacking and cybersecurity fundamentals.
 - 🛡️ Learning security tools in authorized lab environments.
-
-<br/>
-
-<!-- ═══════════════════════════════════════════════════════════
-     6. FEATURED PROJECTS
-═══════════════════════════════════════════════════════════ -->
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 📱 Responsive Tester
-
-Preview websites on mobile, tablet, laptop, and desktop viewports. Includes device frames, ruler and grid overlays, custom sizes, zoom, and keyboard shortcuts.
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-[🔗 Live Demo](https://responsive-tester-one.vercel.app) · [📂 Source](https://github.com/mdalmarzan/responsive-tester)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 almarzan.com
-
-My modern full-stack developer portfolio, showcasing projects, skills, experience, and creative web development work.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-[🔗 Live Site](https://almarzan-com.vercel.app/) · [📂 Source](https://github.com/mdalmarzan/almarzan.com)
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 YouTube 4K Video Downloader
-
-A Python video downloader built for YouTube and other social media platforms.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-[📂 Source](https://github.com/mdalmarzan/-YouTube-4K-Video-Downloader)
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 Programming & Git Notes
-
-A collection of notes on HTML, CSS, JavaScript, Python, and advanced Git & GitHub commands.
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-[📂 Source](https://github.com/mdalmarzan/Complete-Programming-Git-Notes)
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-<sub>Some projects are polished. Some are experiments. Some exist because I wanted to understand how something works.</sub>
-</div>
 
 <br/>
 
