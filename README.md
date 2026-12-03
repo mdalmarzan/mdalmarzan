@@ -93,7 +93,6 @@
 Learn ──▶ Build ──▶ Experiment ──▶ Debug ──▶ Understand ──▶ Improve
 ```
 
-> *"Understand how the system works underneath, build practical software, and iterate through real debugging."*
 
 ## 📊 GitHub Analytics
 
