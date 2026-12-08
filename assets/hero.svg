@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#0B0B10"/><stop offset="1" stop-color="#14101F"/></linearGradient>
+ <linearGradient id="line" x1="100" y1="60" x2="1100" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#42D9F5" stop-opacity=".05"/><stop offset=".5" stop-color="#A78BFA" stop-opacity=".7"/><stop offset="1" stop-color="#42D9F5" stop-opacity=".08"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8B5CF6" stop-opacity=".26"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1200" height="390" rx="18" fill="url(#bg)"/>
+<circle cx="920" cy="95" r="230" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 300H1200M0 330H1200M0 360H1200" stroke="#FFFFFF" stroke-opacity=".035"/>
+<path d="M70 0V390M110 0V390M1150 0V390" stroke="#FFFFFF" stroke-opacity=".035"/>
+<path d="M70 285C250 240 350 325 510 270S800 170 1130 90" stroke="url(#line)" stroke-width="1.5"/>
+<path d="M70 305C260 260 360 345 520 290S810 190 1130 110" stroke="#42D9F5" stroke-opacity=".16"/>
+<circle cx="510" cy="270" r="4" fill="#42D9F5"/><circle cx="510" cy="270" r="13" stroke="#42D9F5" stroke-opacity=".35"/>
+<text x="82" y="72" fill="#A78BFA" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">DEVELOPER PROFILE / 001</text>
+<text x="78" y="177" fill="#F4F1FA" font-family="Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-3">AL MARZAN</text>
+<text x="83" y="218" fill="#D3D0DC" font-family="Arial,sans-serif" font-size="23">Full Stack Developer <tspan fill="#42D9F5">·</tspan> Learning AI Engineering</text>
+<text x="84" y="258" fill="#92909E" font-family="Arial,sans-serif" font-size="15" letter-spacing="1.5">BANGLADESH  /  WEB SYSTEMS  /  APPLIED AI</text>
+<rect x="84" y="316" width="8" height="8" rx="4" fill="#42D9F5"/>
+<text x="104" y="325" fill="#B9B6C4" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">BUILDING · EXPLORING · IMPROVING</text>
+<text x="1116" y="355" fill="#777482" font-family="Arial,sans-serif" font-size="11" text-anchor="end">AM / 2026</text>
+</svg>

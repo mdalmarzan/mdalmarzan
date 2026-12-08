@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" fill="none">
+<rect x="1" y="1" width="1198" height="118" rx="14" fill="#0D0D12" stroke="#292633"/>
+<g font-family="Arial" text-anchor="middle">
+<g fill="#F0EDF7" font-size="14" font-weight="700"><text x="105" y="66">LEARN</text><text x="302" y="66">BUILD</text><text x="500" y="66">EXPERIMENT</text><text x="700" y="66">DEBUG</text><text x="895" y="66">UNDERSTAND</text><text x="1090" y="66">IMPROVE</text></g>
+<g fill="#A78BFA" font-size="10" letter-spacing="2"><text x="105" y="87">01</text><text x="302" y="87">02</text><text x="500" y="87">03</text><text x="700" y="87">04</text><text x="895" y="87">05</text><text x="1090" y="87">06</text></g>
+</g>
+<g stroke="#42D9F5" stroke-opacity=".65" stroke-width="1.5"><path d="M165 60H235l-7-5m7 5-7 5M362 60H433l-7-5m7 5-7 5M560 60H632l-7-5m7 5-7 5M760 60H827l-7-5m7 5-7 5M955 60H1022l-7-5m7 5-7 5"/></g>
+</svg>

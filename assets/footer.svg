@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none">
+<defs><linearGradient id="f"><stop stop-color="#42D9F5" stop-opacity="0"/><stop offset=".5" stop-color="#A78BFA"/><stop offset="1" stop-color="#42D9F5" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="148" rx="14" fill="#0D0D12" stroke="#292633"/>
+<path d="M0 30H1200" stroke="url(#f)" stroke-opacity=".6"/>
+<text x="600" y="70" fill="#F2EFF8" font-family="Arial" font-size="25" font-weight="700" text-anchor="middle">Building with the web.</text>
+<text x="600" y="101" fill="#A78BFA" font-family="Arial" font-size="19" text-anchor="middle">Exploring AI. Learning every day.</text>
+<text x="600" y="128" fill="#777482" font-family="Arial" font-size="10" letter-spacing="3" text-anchor="middle">AL MARZAN / END OF PROFILE</text>
+</svg>
