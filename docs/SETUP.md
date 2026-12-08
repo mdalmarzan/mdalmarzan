@@ -1,17 +1,49 @@
 # Setup
 
-1. Create a **public** repository named exactly `mdalmarzan` (same as the username). GitHub shows its
-   `README.md` on the profile.
-2. Copy everything in this folder into it and push to `main`.
-3. Repository **Settings > Actions > General > Workflow permissions**: choose *Read and write permissions*.
-4. **Actions > Contribution snake > Run workflow**. The first run creates the `output` branch the snake
-   image is read from. After that it refreshes every 12 hours.
-5. Open your profile. The stat cards load from public services and can take a moment.
+## 1. Push to GitHub
+
+Create an **empty, public** repository named exactly `mdalmarzan` on GitHub (same as your username; no
+README, no .gitignore, no licence). Then, inside the unzipped `mdalmarzan` folder:
+
+```bash
+git init -b main
+git add .
+git commit -m "Add profile README"
+git remote add origin https://github.com/mdalmarzan/mdalmarzan.git
+git push -u origin main
+```
+
+GitHub shows this repository's `README.md` at https://github.com/mdalmarzan.
+
+### Already pushed an earlier copy?
+
+If `github.com/mdalmarzan/mdalmarzan` already exists, replace its contents instead of creating a new repo:
+
+```bash
+git clone https://github.com/mdalmarzan/mdalmarzan.git
+cd mdalmarzan
+# delete the old files, then copy everything from this folder in (keep the hidden .git folder)
+git add -A
+git commit -m "Rebuild profile"
+git push
+```
+
+## 2. Turn on the snake
+
+The push in step 1 starts the **Contribution snake** workflow, which creates the `output` branch the
+snake image is read from. Check **Actions** for a green run. If it fails with a 403, open
+**Settings > Actions > General > Workflow permissions**, choose *Read and write permissions*, then use
+**Actions > Contribution snake > Run workflow**. It refreshes every 12 hours after that.
+
+## 3. Check the profile
+
+Open your profile. The animated assets load straight from the repo. The three stat cards load from
+public services and can take a moment on first view.
 
 ## Editing
 
 ```bash
-pip install fonttools brotli
+pip install -r requirements.txt
 python scripts/build_assets.py
 ```
 

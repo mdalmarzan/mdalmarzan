@@ -1,8 +1,4 @@
-<div align="center">
-
-<img src="assets/hero.svg" width="100%" alt="Al Marzan. Full Stack Developer, learning AI engineering. Bangladesh. Active focus: Next.js, TypeScript, Node.js.">
-
-</div>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Al Marzan. Full Stack Developer, learning AI engineering. Bangladesh. Active focus: Next.js, TypeScript, Node.js."></p>
 
 <p><img src="assets/h-about.svg" width="100%" alt="About"></p>
 <p><img src="assets/bio.svg" width="100%" alt="Terminal readout. whoami: Al Marzan, full stack developer, learning AI engineering. overview: a developer focused on building end-to-end web applications across frontend and backend technologies and databases, and exploring practical applications of AI. direction: become a Software Engineer focused on Full-Stack Architecture and Applied AI."></p>
@@ -30,6 +26,7 @@
   <a href="https://almarzan-com.vercel.app/"><img height="54" src="assets/link-portfolio.svg" alt="Portfolio: almarzan-com.vercel.app"></a>
   <a href="mailto:almarzanffxy@gmail.com"><img height="54" src="assets/link-email.svg" alt="Email: almarzanffxy@gmail.com"></a>
   <a href="https://x.com/md_al_marzan"><img height="54" src="assets/link-x.svg" alt="X: @md_al_marzan"></a>
+  <br>
   <a href="https://www.instagram.com/md.almarzan/"><img height="54" src="assets/link-instagram.svg" alt="Instagram: @md.almarzan"></a>
   <a href="https://www.tiktok.com/@md.al.marzan"><img height="54" src="assets/link-tiktok.svg" alt="TikTok: @md.al.marzan"></a>
 </p>
