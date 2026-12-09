@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/hero.svg" width="100%" alt="Al Marzan. Full Stack Developer, learning AI engineering. Bangladesh. Active focus: Next.js, TypeScript, Node.js."></p>
 
 <p><img src="assets/h-about.svg" width="100%" alt="About"></p>
-<p><img src="assets/bio.svg" width="100%" alt="Terminal readout. whoami: Al Marzan, full stack developer, learning AI engineering. overview: a developer focused on building end-to-end web applications across frontend and backend technologies and databases, and exploring practical applications of AI. direction: become a Software Engineer focused on Full-Stack Architecture and Applied AI."></p>
+<p><img src="assets/about.svg" width="100%" alt="About. Al Marzan is a developer focused on building end-to-end web applications, working across frontend and backend technologies, databases, and exploring practical applications of artificial intelligence. Direction: become a Software Engineer focused on Full-Stack Architecture and Applied AI. Based in Bangladesh."></p>
 
 <p><img src="assets/h-build.svg" width="100%" alt="What I build"></p>
 <p><img src="assets/build.svg" width="100%" alt="Full-stack web development with TypeScript, React, Next.js, Node.js and SQL/NoSQL databases. AI engineering with LLMs, RAG, tool-using agents, MCP and local models through Ollama. Systems and security: Linux, Kali Linux, networking and ethical hacking in authorized lab environments. Engineering philosophy: understand fundamentals first, build practical software, experiment, debug, and improve continuously."></p>
@@ -37,7 +37,12 @@
   <a href="https://github.com/mdalmarzan?tab=repositories"><img src="assets/langs.svg" width="49%" alt="Top languages across public repositories."></a>
 </p>
 <p><a href="https://github.com/mdalmarzan"><img src="assets/activity.svg" width="100%" alt="Weekly contributions over the last 12 months, with current streak and longest streak."></a></p>
-<p align="center"><img width="100%" alt="Contribution graph with an animated snake eating the days" src="https://raw.githubusercontent.com/mdalmarzan/mdalmarzan/output/github-snake-dark.svg"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdalmarzan/mdalmarzan/output/github-snake-dark.svg">
+    <img width="100%" alt="Contribution graph with an animated snake eating the days" src="https://raw.githubusercontent.com/mdalmarzan/mdalmarzan/output/github-snake.svg">
+  </picture>
+</p>
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>
 

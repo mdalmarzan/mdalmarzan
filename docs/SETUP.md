@@ -35,14 +35,15 @@ Two workflows keep the profile live. Check **Actions** for green runs.
 - **Refresh stats** rebuilds `stats.svg`, `langs.svg` and `activity.svg` from your GitHub data every 6 hours and
   commits them. Run it once now: **Actions > Refresh stats > Run workflow**. Until it runs, the cards show the
   numbers shipped in `data/stats.json`.
-- **Contribution snake** creates the `output` branch the snake image is read from. The push in step 1 starts it. Check **Actions** for a green run. If it fails with a 403, open
-**Settings > Actions > General > Workflow permissions**, choose *Read and write permissions*, then use
-**Actions > Contribution snake > Run workflow**. It refreshes every 12 hours after that.
+- **Contribution snake** creates the `output` branch that the snake image is read from, in a dark and a light
+  version chosen by your GitHub theme. The push in step 1 starts it. It refreshes every 12 hours after that.
+
+If either run fails with a 403, open **Settings > Actions > General > Workflow permissions**, choose
+*Read and write permissions*, then run the workflow again from the **Actions** tab.
 
 ## 3. Check the profile
 
-Open your profile. The animated assets load straight from the repo. The three stat cards load from
-public services and can take a moment on first view.
+Open your profile. The banner, panels and stat cards all load from your own repository.
 
 ## Editing
 
