@@ -28,10 +28,14 @@ git commit -m "Rebuild profile"
 git push
 ```
 
-## 2. Turn on the snake
+## 2. Turn on the workflows
 
-The push in step 1 starts the **Contribution snake** workflow, which creates the `output` branch the
-snake image is read from. Check **Actions** for a green run. If it fails with a 403, open
+Two workflows keep the profile live. Check **Actions** for green runs.
+
+- **Refresh stats** rebuilds `stats.svg`, `langs.svg` and `activity.svg` from your GitHub data every 6 hours and
+  commits them. Run it once now: **Actions > Refresh stats > Run workflow**. Until it runs, the cards show the
+  numbers shipped in `data/stats.json`.
+- **Contribution snake** creates the `output` branch the snake image is read from. The push in step 1 starts it. Check **Actions** for a green run. If it fails with a 403, open
 **Settings > Actions > General > Workflow permissions**, choose *Read and write permissions*, then use
 **Actions > Contribution snake > Run workflow**. It refreshes every 12 hours after that.
 
@@ -50,9 +54,10 @@ python scripts/build_assets.py
 All copy, links, stages and stack items live in the data block at the top of the script. Commit the
 regenerated `assets/*.svg`.
 
-## If a stat card shows an error
+## Third-party services
 
-The three stat cards come from hosted services (`github-readme-stats.vercel.app` and
-`streak-stats.demolab.com`). Public instances are rate-limited and occasionally down. Both projects
-document self-hosting and GitHub Action alternatives; swap the `src` URL in `README.md` for your own.
-Nothing else in the README depends on a third party.
+None. The stats, languages and activity cards are generated inside your own repository, so they cannot be rate-limited
+or taken down by someone else's server. To refresh them by hand: `GITHUB_TOKEN=<token> python scripts/fetch_stats.py`.
+
+Language shares start out counted by repository (from the shipped data). After the first **Refresh stats** run they
+switch to code size, as reported by the GitHub API.

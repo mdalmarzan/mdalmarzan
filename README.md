@@ -33,12 +33,10 @@
 
 <p><img src="assets/h-activity.svg" width="100%" alt="GitHub activity"></p>
 <p align="center">
-  <a href="https://github.com/mdalmarzan"><img height="190" alt="GitHub statistics for mdalmarzan" src="https://github-readme-stats.vercel.app/api?username=mdalmarzan&amp;show_icons=true&amp;custom_title=GitHub%20statistics&amp;bg_color=082B23&amp;border_color=1C5A49&amp;title_color=3BE8A8&amp;text_color=E8F5EE&amp;icon_color=3BE8A8&amp;ring_color=F42A41&amp;border_radius=6"></a>
-  <a href="https://github.com/mdalmarzan?tab=repositories"><img height="190" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdalmarzan&amp;layout=compact&amp;langs_count=6&amp;custom_title=Top%20languages&amp;bg_color=082B23&amp;border_color=1C5A49&amp;title_color=3BE8A8&amp;text_color=E8F5EE&amp;border_radius=6"></a>
+  <a href="https://github.com/mdalmarzan"><img src="assets/stats.svg" width="49%" alt="GitHub statistics for mdalmarzan: contributions in the last 12 months, public repositories, stars earned, followers and longest streak."></a>
+  <a href="https://github.com/mdalmarzan?tab=repositories"><img src="assets/langs.svg" width="49%" alt="Top languages across public repositories."></a>
 </p>
-<p align="center">
-  <a href="https://github.com/mdalmarzan"><img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=mdalmarzan&amp;background=082B23&amp;border=1C5A49&amp;stroke=1C5A49&amp;ring=F42A41&amp;fire=F42A41&amp;currStreakNum=E8F5EE&amp;currStreakLabel=3BE8A8&amp;sideNums=E8F5EE&amp;sideLabels=8CB3A3&amp;dates=8CB3A3&amp;border_radius=6"></a>
-</p>
+<p><a href="https://github.com/mdalmarzan"><img src="assets/activity.svg" width="100%" alt="Weekly contributions over the last 12 months, with current streak and longest streak."></a></p>
 <p align="center"><img width="100%" alt="Contribution graph with an animated snake eating the days" src="https://raw.githubusercontent.com/mdalmarzan/mdalmarzan/output/github-snake-dark.svg"></p>
 
 <p><img src="assets/divider.svg" width="100%" alt=""></p>

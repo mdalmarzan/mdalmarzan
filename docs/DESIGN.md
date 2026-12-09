@@ -59,6 +59,15 @@ meta 10.5 to 13. Mono body line length stays under 60 characters.
 | Packet | 2.4 to 6.5 s linear | Something moving through a pipeline. Faster means more active |
 | Highlight | 12 s loop, 0.5 s lead | The pulse reaches a card or loop node |
 | Blink | 1.1 s, stepped | Cursor |
+| Glow pulse | 3 to 6 s ease-in-out | A wide, low-opacity stroke behind an edge or bar. Cheap fake glow: no blur filter on lines |
+| Twinkle | 3 to 7 s, random phase | Hero starfield only |
+| Sonar | 6 s ease-out, two rings 3 s apart | The sun in the hero |
+| Lit panel | 12 s loop, 3 s apart | One panel in `build.svg` lights its border at a time |
+| Scanline | 8 s linear | Terminal in `bio.svg` |
+
+Glow is applied with a blur filter only to small, compact shapes (dots, cursor, packets, bar highlights). Lines and
+panel edges get a wide translucent companion stroke instead, because a blur filter clips to nothing on a
+zero-height shape.
 
 Motion always encodes something: typing is a command being entered, packets are data moving, the loop
 comet is the current step. There are no entrance fades and no per-card hover effects.
@@ -76,6 +85,11 @@ comet is the current step. There are no entrance fades and no per-card hover eff
 | Diagram | `systems.svg` | one | Request out (jade), reply back (lamp), inside a dashed "authorized lab" boundary |
 | Loop | `workflow.svg` | six steps | Active node, label and centre readout follow the comet |
 | Link chip | `link-*.svg` | five | Static; the whole chip is the link target |
+| Stats card | `stats.svg` | one | Orbit ring with a comet around the year's contribution total; four tiles with a sweeping light |
+| Languages card | `langs.svg` | one | Segmented bar with a travelling sheen; legend with per-language bars |
+| Activity chart | `activity.svg` | one | 53 weekly bars; a highlight sweeps left to right; red dot marks the current week |
+
+The three cards are generated from `data/stats.json` (see `scripts/fetch_stats.py`), not hand-edited.
 
 ### Roadmap stage encoding
 

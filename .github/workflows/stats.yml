@@ -1,0 +1,38 @@
+name: Refresh stats
+
+# Rebuilds the stats, languages and activity cards from the GitHub API and commits them.
+# Runs every 6 hours and on demand. Commits made with GITHUB_TOKEN do not trigger other workflows.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install dependencies
+        run: |
+          python3 -m venv .venv
+          . .venv/bin/activate
+          pip install -r requirements.txt
+
+      - name: Fetch stats and rebuild cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          . .venv/bin/activate
+          python scripts/fetch_stats.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json assets/stats.svg assets/langs.svg assets/activity.svg
+          if git diff --cached --quiet; then echo "No changes."; else git commit -m "Refresh stats" && git push; fi
