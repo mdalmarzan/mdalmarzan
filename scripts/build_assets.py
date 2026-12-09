@@ -29,7 +29,7 @@ DATA = HERE.parent / "data" / "stats.json"
 # ───────────────────────────── profile data ─────────────────────────────────
 NAME = "Al Marzan"
 LINKS = [  # slug, label, value
-    ("portfolio", "Portfolio", "almarzan-com.vercel.app"),
+    ("portfolio", "Portfolio", "https://almarzan.netlify.app/"),
     ("email", "Email", "almarzanffxy@gmail.com"),
     ("x", "X", "@md_al_marzan"),
     ("instagram", "Instagram", "@md.almarzan"),
