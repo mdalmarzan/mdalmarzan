@@ -96,7 +96,7 @@
 
 **Learning workflow:** Learn, Build, Experiment, Debug, Understand, Improve.
 
-**Elsewhere:** [Portfolio](https://almarzan-com.vercel.app/), [X](https://x.com/md_al_marzan), [Instagram](https://www.instagram.com/md.almarzan/), [TikTok](https://www.tiktok.com/@md.al.marzan), [Email](mailto:almarzanffxy@gmail.com)
+**Elsewhere:** [Portfolio](https://almarzan.netlify.app/), [X](https://x.com/md_al_marzan), [Instagram](https://www.instagram.com/md.almarzan/), [TikTok](https://www.tiktok.com/@md.al.marzan), [Email](mailto:almarzanffxy@gmail.com)
 
 *Building with the web. Exploring AI. Learning every day.*
 
