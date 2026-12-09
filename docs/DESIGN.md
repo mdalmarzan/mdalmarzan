@@ -81,8 +81,11 @@ Flat and purposeful. Nothing glows. Each animation shows something:
 | How I work | A marker travels the loop; the active step, its label and the centre readout follow |
 | Stats | One value at a time turns orange; language bars redraw every 14 s; a sweep crosses the weekly bars |
 
-`prefers-reduced-motion: reduce` stops every animation. Typed lines show in full, the hero shows only its
-first line, and decorative flashes stay hidden.
+Animations play on every device. The `prefers-reduced-motion: reduce` rule is off by default
+(`RESPECT_REDUCED_MOTION = False` in `build_assets.py`), because browsers on PCs with OS animations switched
+off (Windows "Animation effects", battery saver, remote desktop) report it too, and every graphic froze there
+while still moving on phones. Set the flag to `True` and rebuild to restore it: that stops every animation, typed
+lines show in full, the hero shows only its first line, and decorative flashes stay hidden.
 
 ## Roadmap stage encoding
 

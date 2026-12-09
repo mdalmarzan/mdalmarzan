@@ -7,7 +7,8 @@ Builds every SVG in ../assets from the data block below (and data/stats.json for
 
 GitHub renders README images through <img>, so SVGs cannot load fonts, scripts or anything external.
 This script embeds a per-file *subset* of three open-license fonts as base64 and measures real glyph
-widths so layouts are exact. All motion is plain CSS and respects prefers-reduced-motion.
+widths so layouts are exact. All motion is plain CSS. By default it plays on every device, including PCs
+whose OS has "animation effects" switched off (see RESPECT_REDUCED_MOTION below).
 Edit the data, re-run, commit.
 """
 from __future__ import annotations
@@ -29,7 +30,7 @@ DATA = HERE.parent / "data" / "stats.json"
 # ───────────────────────────── profile data ─────────────────────────────────
 NAME = "Al Marzan"
 LINKS = [  # slug, label, value
-    ("portfolio", "Portfolio", "https://almarzan.netlify.app/"),
+    ("portfolio", "Portfolio", "almarzan.netlify.app"),
     ("email", "Email", "almarzanffxy@gmail.com"),
     ("x", "X", "@md_al_marzan"),
     ("instagram", "Instagram", "@md.almarzan"),
@@ -169,8 +170,14 @@ BASE_CSS = (
     "@keyframes blink{0%{opacity:1}50%{opacity:0}}.bl{animation:blink 1.1s steps(1,end) infinite}"
     "@keyframes ping{0%{transform:scale(1);opacity:.8}100%{transform:scale(3.2);opacity:0}}"
 )
+# Why this is False: a browser reports "prefers-reduced-motion: reduce" whenever the OS has animations turned off
+# (Windows "Animation effects" off, battery saver, remote desktop, some Linux desktops). Phones almost never have it
+# on. With the media query below included, every graphic froze on those PCs while still moving on phones.
+# Set this to True to bring back the accessibility rule that stops all motion for people who ask for it.
+RESPECT_REDUCED_MOTION = False
 REDUCE = ("@media (prefers-reduced-motion:reduce){*{animation:none!important}"
-          ".cv{transform:translateX(6000px)}.cg{display:none}.gt{opacity:1!important}.alt{display:none}}")
+          ".cv{transform:translateX(6000px)}.cg{display:none}.gt{opacity:1!important}.alt{display:none}}"
+          if RESPECT_REDUCED_MOTION else "")
 
 
 class Svg:

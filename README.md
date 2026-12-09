@@ -23,7 +23,7 @@
 
 <p><img src="assets/h-links.svg" width="100%" alt="Elsewhere"></p>
 <p align="center">
-  <a href="https://almarzan-com.vercel.app/"><img height="54" src="assets/link-portfolio.svg" alt="Portfolio: almarzan-com.vercel.app"></a>
+  <a href="https://almarzan.netlify.app/"><img height="54" src="assets/link-portfolio.svg" alt="Portfolio: almarzan.netlify.app"></a>
   <a href="mailto:almarzanffxy@gmail.com"><img height="54" src="assets/link-email.svg" alt="Email: almarzanffxy@gmail.com"></a>
   <a href="https://x.com/md_al_marzan"><img height="54" src="assets/link-x.svg" alt="X: @md_al_marzan"></a>
   <br>
