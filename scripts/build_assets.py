@@ -84,9 +84,9 @@ SYSTEMS = [
 ]
 LOOP = ["Learn", "Build", "Experiment", "Debug", "Understand", "Improve"]
 STATEMENT = [["Building with", "the web."], ["Exploring AI."], ["Learning", "every day."]]  # deliberate line breaks
-SECTIONS = [("about", "About"), ("build", "What I build"), ("roadmap", "Roadmap"), ("stack", "Stack"),
-            ("ai", "AI engineering"), ("systems", "Linux and security"), ("loop", "How I work"),
-            ("links", "Elsewhere"), ("activity", "GitHub activity")]
+SECTIONS = [("about", "About"), ("focus", "Current focus"), ("build", "What I build"), ("roadmap", "Roadmap"),
+            ("stack", "Stack"), ("ai", "AI engineering"), ("systems", "Linux and security"),
+            ("loop", "How I work"), ("links", "Elsewhere"), ("activity", "GitHub activity")]
 
 # ───────────────────────────── design tokens: white, red and black ──────────
 C = dict(
@@ -294,7 +294,7 @@ def hero():
           s.t(50, 196, "Full Stack Developer", "b", 6, 26, C["paper"]),
           s.t(50, 230, "Learning AI Engineering", "b", 4, 26, C["red"]),
           f'<rect x="50" y="252" width="4" height="30" fill="{C["red"]}"/>')
-    T, slot = 6 * len(HERO_ROLES), 6
+    T, slot = 5 * len(HERO_ROLES), 5
     for i, role in enumerate(HERO_ROLES):
         s.typed(68, 274, [(role, "m", 4, C["white"])], 17, C["ink"], T, 0.5 + slot * i, 22,
                 erase=(slot * i + 4.6, 0.9), gate=(slot * i + 0.3, slot * i + 5.6), alt=i > 0, clip="rd")
@@ -317,7 +317,7 @@ def header(slug, title, i):
     s.add(f'<rect x="48" y="20" width="8" height="34" fill="{C["red"]}"/>', s.t(70, 52, title, "d", 8, 40, C["white"]),
           f'<path d="M{x0:.0f} 40H912" stroke="{C["line"]}" stroke-width="1.5"/>',
           f'<path d="M{x0:.0f} 40H912" stroke="{C["red"]}" stroke-width="3" stroke-dasharray="60 {L + 60:.0f}" '
-          f'style="animation:tr 7s linear infinite;animation-delay:-{(i * 1.9) % 7:.1f}s"/>')
+          f'style="animation:tr 5.5s linear infinite;animation-delay:-{(i * 1.6) % 5.5:.1f}s"/>')
     return s.render()
 
 
@@ -325,7 +325,7 @@ def divider():
     s = Svg("divider", 960, 20, "Section divider")
     s.css.append("@keyframes dv{from{transform:translateX(-120px)}to{transform:translateX(1000px)}}")
     s.add(f'<path d="M0 10H960" stroke="{C["line"]}" stroke-width="1.5"/>',
-          f'<rect x="0" y="8.5" width="120" height="3" fill="{C["red"]}" style="animation:dv 10s linear infinite"/>')
+          f'<rect x="0" y="8.5" width="120" height="3" fill="{C["red"]}" style="animation:dv 8s linear infinite"/>')
     return s.render()
 
 
@@ -340,7 +340,7 @@ def link_chip(slug, label, value, i):
     s.add(f'<rect width="{w}" height="{h}" fill="{bgc}"/>',
           *([] if primary else [f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" fill="none" stroke="{C["line"]}" stroke-width="1.5"/>']),
           f'<g clip-path="url(#c)"><rect width="5" height="{h}" fill="{bar}"/>'
-          f'<rect y="{h - 3}" width="80" height="3" fill="{bar}" style="animation:lt 5s linear infinite;animation-delay:-{i * 1.3:.1f}s"/></g>',
+          f'<rect y="{h - 3}" width="80" height="3" fill="{bar}" style="animation:lt 4.2s linear infinite;animation-delay:-{i * 1.1:.1f}s"/></g>',
           s.t(24, 23, label, "b", 6, 12, sub), s.t(24, 44, value, "m", 6, 15, fg))
     return s.render()
 
@@ -387,7 +387,7 @@ def about():
                 run = " ".join(x for x, _ in ln[j:k + 1])
                 x0 = left + tw(pre, "d", 7, size)
                 s.add(f'<rect x="{x0 - 6:.1f}" y="{by - 30}" width="{tw(run.rstrip(",."), "d", 7, size) + 12:.1f}" height="40" fill="{C["red"]}" '
-                      f'style="transform-box:fill-box;transform-origin:left center;animation:hlg 10s ease-in-out infinite"/>')
+                      f'style="transform-box:fill-box;transform-origin:left center;animation:hlg 8s ease-in-out infinite"/>')
                 j = k + 1
             else:
                 j += 1
@@ -416,7 +416,7 @@ def build():
         lines = wrap(body, "b", 4, 17, 456)
         s.add(f'<path d="M48 {y0}H912" stroke="{C["line"]}" stroke-width="1.5"/>',
               f'<rect x="48" y="{y0 + 24}" width="6" height="{rh - 48}" fill="{C["line"]}"/>',
-              f'<rect x="48" y="{y0 + 24}" width="6" height="{rh - 48}" fill="{C["red"]}" style="opacity:0;animation:act 12s linear infinite;animation-delay:{i * 3}s"/>',
+              f'<rect x="48" y="{y0 + 24}" width="6" height="{rh - 48}" fill="{C["red"]}" style="opacity:0;animation:act 10s linear infinite;animation-delay:{i * 2.5}s"/>',
               s.t(74, y0 + rh / 2 + size * 0.34, title, "d", 8, size, C["white"]))
         for k, ln in enumerate(lines):
             s.add(s.t(456, y0 + rh / 2 + 6 - (len(lines) - 1) * 12 + k * 24, ln, "b", 4, 17, C["paper_lo"]))
@@ -479,7 +479,7 @@ def stack():
                 cx_, cy_ = gx, cy_ + 42
             s.add(f'<rect x="{cx_:.1f}" y="{cy_}" width="{w:.1f}" height="34" fill="none" stroke="{C["line"]}" stroke-width="1.5"/>',
                   s.t(cx_ + 12, cy_ + 22, chip, "m", 4, 14, C["paper"]),
-                  f'<g style="opacity:0;animation:scan 9s linear infinite;animation-delay:{idx * .42:.2f}s">'
+                  f'<g style="opacity:0;animation:scan 7.5s linear infinite;animation-delay:{idx * .34:.2f}s">'
                   f'<rect x="{cx_:.1f}" y="{cy_}" width="{w:.1f}" height="34" fill="{C["red"]}"/>'
                   + s.t(cx_ + 12, cy_ + 22, chip, "m", 4, 14, C["ink"]) + "</g>")
             cx_ += w + 8
@@ -492,7 +492,7 @@ def ai():
     s = Svg("ai", 960, 372, "AI engineering learning areas",
             " ".join(f"{t}: {b}" for t, b in AI))
     s.bg(C["ink"])
-    T = 12
+    T = 10
     s.css.append("@keyframes pk{0%{transform:translateX(0);opacity:0}1%{opacity:1}49%{transform:translateX(816px);opacity:1}"
                  "50%{transform:translateX(816px);opacity:0}100%{transform:translateX(0);opacity:0}}"
                  f"@keyframes ttl{{0%{{fill:{C['white']}}}4%{{fill:{C['red']}}}16%{{fill:{C['red']}}}24%{{fill:{C['white']}}}100%{{fill:{C['white']}}}}}")
@@ -535,8 +535,8 @@ def systems():
           f'<circle cx="{cx}" cy="{ay}" r="10" fill="none" stroke="{N}" stroke-width="2"/><circle cx="{cx}" cy="{ay}" r="3" fill="{N}"/>',
           s.t(ax, 182, "Linux host", "b", 4, 14, C["line"], "middle"), s.t(bx, 182, "network", "b", 4, 14, C["line"], "middle"),
           s.t(cx, 182, "lab target", "b", 4, 14, C["line"], "middle"),
-          f'<rect x="{ax + 34}" y="{ay - 6}" width="12" height="12" fill="{O}" stroke="{N}" stroke-width="1.5" style="opacity:0;animation:fwd 6s linear infinite"/>',
-          f'<rect x="{cx - 46}" y="{ay - 6}" width="12" height="12" fill="{N}" style="opacity:0;animation:rev 6s linear infinite"/>')
+          f'<rect x="{ax + 34}" y="{ay - 6}" width="12" height="12" fill="{O}" stroke="{N}" stroke-width="1.5" style="opacity:0;animation:fwd 5s linear infinite"/>',
+          f'<rect x="{cx - 46}" y="{ay - 6}" width="12" height="12" fill="{N}" style="opacity:0;animation:rev 5s linear infinite"/>')
     return s.render()
 
 
@@ -545,7 +545,7 @@ def workflow():
     s = Svg("workflow", 960, 372, "How Al Marzan works",
             "A six-step loop: " + ", ".join(LOOP) + ". A marker travels around it. " + " ".join(" ".join(x) for x in STATEMENT))
     s.bg(C["ink"])
-    T, O = 12, C["red"]
+    T, O = 10, C["red"]
     cx, cy, r = 252, 186, 94
     circ, seg = 2 * math.pi * r, 20
     head = 4 * seg / circ * 360
