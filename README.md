@@ -3,14 +3,6 @@
 <p><img src="assets/h-about.svg" width="100%" alt="About"></p>
 <p><img src="assets/about.svg" width="100%" alt="About. Al Marzan is a developer focused on building end-to-end web applications, working across frontend and backend technologies, databases, and exploring practical applications of artificial intelligence. Direction: become a Software Engineer focused on Full-Stack Architecture and Applied AI. Based in Bangladesh."></p>
 
-<p><img src="assets/h-focus.svg" width="100%" alt="Current focus"></p>
-
-**Current focus**
-
-- Building end-to-end applications across frontend, backend, databases, and deployment.
-- Learning practical AI engineering with RAG, agents, MCP, and locally hosted models.
-- Strengthening Linux, networking, and cybersecurity fundamentals through authorized labs.
-
 <p><img src="assets/h-build.svg" width="100%" alt="What I build"></p>
 <p><img src="assets/build.svg" width="100%" alt="Full-stack web development with TypeScript, React, Next.js, Node.js and SQL/NoSQL databases. AI engineering with LLMs, RAG, tool-using agents, MCP and local models through Ollama. Systems and security: Linux, Kali Linux, networking and ethical hacking in authorized lab environments. Engineering philosophy: understand fundamentals first, build practical software, experiment, debug, and improve continuously."></p>
 
@@ -28,12 +20,6 @@
 
 <p><img src="assets/h-loop.svg" width="100%" alt="How I work"></p>
 <p><img src="assets/workflow.svg" width="100%" alt="Learn, Build, Experiment, Debug, Understand, Improve. Building with the web. Exploring AI. Learning every day."></p>
-
-**Engineering principles**
-
-- Understand fundamentals before adding abstractions.
-- Build practical software, then improve it through experiments and debugging.
-- Keep the learning loop continuous: Learn, Build, Experiment, Debug, Understand, Improve.
 
 <p><img src="assets/h-links.svg" width="100%" alt="Elsewhere"></p>
 <p align="center">
@@ -75,12 +61,6 @@
 - AI engineering: LLMs, retrieval-augmented generation (RAG), tool-using agents, Model Context Protocol (MCP), and local models through Ollama.
 - Systems and security: Linux, Kali Linux, networking, and ethical hacking in authorized lab environments.
 - Engineering philosophy: understand fundamentals first, build practical software, experiment, debug, and improve continuously.
-
-**Current focus**
-
-- Building end-to-end applications across frontend, backend, databases, and deployment.
-- Learning practical AI engineering with RAG, agents, MCP, and locally hosted models.
-- Strengthening Linux, networking, and cybersecurity fundamentals through authorized labs.
 
 **Roadmap**
 
