@@ -21,10 +21,11 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          # Orange snake over a navy-to-orange ramp. Five dot colours each, empty cell first.
+          # Dark theme: white snake over a black-to-red ramp. Light theme: black snake over a white-to-red ramp.
+          # Five dot colours each, empty cell first.
           outputs: |
-            dist/github-snake-dark.svg?color_snake=#fca311&color_dots=#29447e,#3e67bf,#7e99d5,#beccea,#ffffff
-            dist/github-snake.svg?color_snake=#fca311&color_dots=#e5e5e5,#beccea,#7e99d5,#3e67bf,#14213d
+            dist/github-snake-dark.svg?color_snake=#ffffff&color_dots=#262626,#6b1014,#a8151c,#d81f26,#ff4d4d
+            dist/github-snake.svg?color_snake=#0b0b0b&color_dots=#ebebeb,#f9c0c0,#f48282,#ef2b2b,#8c0f15
 
       - name: Publish to the output branch
         working-directory: dist
