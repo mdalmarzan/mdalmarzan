@@ -1,42 +1,42 @@
 {
  "user": "mdalmarzan",
- "updated": "2026-12-08",
- "source": "public profile pages",
+ "updated": "2026-12-14",
+ "source": "GitHub GraphQL API",
  "repos": 17,
  "stars": 9,
  "forks": 0,
  "followers": 3,
- "contributions": 8997,
- "streak_current": 342,
- "streak_longest": 342,
- "langs_basis": "repositories",
+ "contributions": 9158,
+ "streak_current": 348,
+ "streak_longest": 348,
+ "langs_basis": "code size",
  "langs": [
   {
-   "name": "JavaScript",
-   "weight": 5
-  },
-  {
    "name": "Python",
-   "weight": 3
+   "weight": 1158383
   },
   {
    "name": "TypeScript",
-   "weight": 2
+   "weight": 405243
+  },
+  {
+   "name": "JavaScript",
+   "weight": 404475
   },
   {
    "name": "HTML",
-   "weight": 1
+   "weight": 175297
   },
   {
    "name": "CSS",
-   "weight": 1
+   "weight": 112911
+  },
+  {
+   "name": "Batchfile",
+   "weight": 54
   }
  ],
  "weekly": [
-  [
-   "2025-12-07",
-   0
-  ],
   [
    "2025-12-14",
    0
@@ -243,7 +243,11 @@
   ],
   [
    "2026-12-06",
-   58
+   167
+  ],
+  [
+   "2026-12-13",
+   52
   ]
  ]
 }
